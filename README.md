@@ -8,7 +8,7 @@ Mechanical engineering senior at the University of Illinois Urbana-Champaign (B.
 ## Current work
 
 - **FDM printer energy monitoring** (ME 497 independent study, advised by Prof. Mickey Clemon): I designed and assembled a 120 V power-logger enclosure for a DENT ELITEpro XC to measure printer energy across preheating, printing, idling, and standby. The enclosure was assembled and the commissioning procedure prepared in November 2026; it has not been powered on yet, and no printer energy data has been collected. [Interactive assembly guide](https://diyunz.github.io/printer-energy-monitor-wiring/) · [Repository](https://github.com/DiyunZ/printer-energy-monitor-wiring)
-- **DISSCO** (NCSA SPIN intern, advised by Prof. Sever Tipei): I contribute to an open-source C++ platform for algorithmic composition and sound synthesis. My work includes fixing LilyPond score export so exported scores match the composed music and packaging releases for Windows, Linux, and macOS. [Score export fix](https://github.com/cmp-illinois/DISSCO/pull/198) · [Repository](https://github.com/cmp-illinois/DISSCO)
+- **DISSCO** (NCSA SPIN intern, advised by Prof. Sever Tipei): I contribute to an open-source C++ platform for algorithmic composition and sound synthesis. My work includes fixing LilyPond score export so exported scores match the composed music and packaging releases for Windows, Linux, and macOS. [Repository](https://github.com/cmp-illinois/DISSCO)
 
 ## Projects
 
