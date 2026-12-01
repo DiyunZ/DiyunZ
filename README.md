@@ -49,7 +49,7 @@ I did most of the design, CAD, and fabrication for a single-motor, eight-leg wal
 <a href="https://github.com/DiyunZ/crab-walker">crab-walker</a>
 </td>
 <td width="50%" valign="top">
-<img src="assets/card-ur3-drawing.jpg" alt="Cat outline drawn by the UR3 arm" width="100%"><br>
+<img src="assets/card-ur3-drawing.jpg" alt="Two portraits drawn on paper by the UR3 arm" width="100%"><br>
 <b>UR3 Image-to-Drawing Robot</b> (ME 445 / ECE 470, team of two)<br>
 Daniel Cai and I built a system that turns image contours into marker strokes on a UR3 arm. I wrote the forward and inverse kinematics from scratch. Each drawing took 5 to 30 minutes.<br>
 <a href="https://youtu.be/CUzS16VnLjQ">Watch the UR3 draw</a>
