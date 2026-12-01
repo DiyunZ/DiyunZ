@@ -29,7 +29,7 @@ I compared five ways to run a robot's two-second plans in simulation. When the c
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/card-energy-monitor.jpg" alt="Interactive 3D wiring guide for the energy-monitor enclosure" width="100%"><br>
+<img src="https://raw.githubusercontent.com/DiyunZ/printer-energy-monitor-wiring/main/assets/build/assembled-open.jpg" alt="Assembled power-logger enclosure with the clear lid open" width="100%"><br>
 <b>Printer Energy Monitor</b> (ME 497 independent study)<br>
 I designed and assembled a 120 V power-logger enclosure for a DENT ELITEpro XC and published an interactive guide showing the wiring and assembly.<br>
 <a href="https://diyunz.github.io/printer-energy-monitor-wiring/">Interactive assembly guide</a>
