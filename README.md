@@ -8,7 +8,7 @@ Mechanical engineering senior at the University of Illinois Urbana-Champaign (B.
 ## Current work
 
 - **FDM printer energy monitoring** (ME 497 independent study, advised by Prof. Mickey Clemon): I designed and assembled a 120 V power-logger enclosure for a DENT ELITEpro XC to measure printer energy across preheating, printing, idling, and standby. The enclosure was assembled and the commissioning procedure prepared in November 2026; it has not been powered on yet, and no printer energy data has been collected. [Interactive assembly guide](https://diyunz.github.io/printer-energy-monitor-wiring/) · [Repository](https://github.com/DiyunZ/printer-energy-monitor-wiring)
-- **DISSCO** (NCSA SPIN intern, advised by Prof. Sever Tipei): second-largest contributor to an open-source C++ platform for algorithmic composition and sound synthesis. My work includes fixing LilyPond score export so exported scores match the composed music and packaging releases for Windows, Linux, and macOS. [Score export fix](https://github.com/cmp-illinois/DISSCO/pull/198) · [Repository](https://github.com/cmp-illinois/DISSCO)
+- **DISSCO** (NCSA SPIN intern, advised by Prof. Sever Tipei): I contribute to an open-source C++ platform for algorithmic composition and sound synthesis. My work includes fixing LilyPond score export so exported scores match the composed music and packaging releases for Windows, Linux, and macOS. [Score export fix](https://github.com/cmp-illinois/DISSCO/pull/198) · [Repository](https://github.com/cmp-illinois/DISSCO)
 
 ## Projects
 
@@ -17,7 +17,7 @@ Mechanical engineering senior at the University of Illinois Urbana-Champaign (B.
 <td width="50%" valign="top">
 <img src="https://raw.githubusercontent.com/DiyunZ/three-speed-racer/main/media/photo-front.jpg" alt="Finished 3D-printed three-speed RC car" width="100%"><br>
 <b>Three-Speed RC Racer</b> (ME 371, team of four)<br>
-I led the design and CAD for a 3D-printed RC car whose single servo shifts three forward gears and mechanical reverse, meeting all seven course goals for $27.44 of a $35 budget.<br>
+I designed the gearbox and chassis of a 3D-printed RC car. One servo shifts three forward gears and mechanical reverse. The car met all seven course goals for $27.44 of a $35 budget.<br>
 <a href="https://github.com/DiyunZ/three-speed-racer">three-speed-racer</a>
 </td>
 <td width="50%" valign="top">
@@ -45,7 +45,7 @@ With two teammates, I weighed about 91 kg and sorted about 17 kg of 3D-printing 
 <td width="50%" valign="top">
 <img src="assets/card-crab-walker.jpg" alt="Crab Walker crossing the grass terrain" width="100%"><br>
 <b>Crab Walker</b> (ME 370, team of four)<br>
-I did most of the design, CAD, and fabrication for a single-motor, eight-leg walking robot. It carried its payload across grass, pebbles, and hills, and also cleared a steeper hill route and a rocky route, for $56.30 of a $60 budget.<br>
+I designed the legs, pickup scoop, and release gate of an eight-leg walking robot so that one motor drives all three. It carried its payload across grass, pebbles, and hills, and also cleared a steeper hill route and a rocky route, for $56.30 of a $60 budget.<br>
 <a href="https://github.com/DiyunZ/crab-walker">crab-walker</a>
 </td>
 <td width="50%" valign="top">
